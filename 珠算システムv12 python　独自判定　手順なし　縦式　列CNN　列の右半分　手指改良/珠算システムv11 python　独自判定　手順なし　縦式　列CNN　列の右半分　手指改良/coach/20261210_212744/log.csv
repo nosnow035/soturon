@@ -1,0 +1,110 @@
+﻿time,event,q,problem,step,kind,target,read,conf,step_s,note
+21:27:44,start,1,70 − 61,1,clear,0,,,0.0,10 problems
+21:27:44,step,1,70 − 61,1,clear,0,,,0.0,
+21:27:45,done_step,1,70 − 61,1,clear,0,0,0.99,0.4,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+21:27:46,step,1,70 − 61,2,set,70,0,0.99,0.0,
+21:27:48,finger,1,70 − 61,2,set,70,70,1.00,2.1,"ok: 十の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 6)"
+21:27:48,finger,1,70 − 61,2,set,70,70,1.00,2.1,"ok: 十の位 一珠 入れる 2 - expected 親指, used 親指 (votes thumb 6, index 0)"
+21:27:48,done_step,1,70 − 61,2,set,70,70,1.00,2.4,half right: 十の位 right
+21:27:49,step,1,70 − 61,3,sub,10,70,1.00,0.0,
+21:27:52,finger,1,70 − 61,3,sub,10,60,0.95,3.3,"ok: 十の位 一珠 払う 1 - expected 人差し指, used 人差し指 (votes thumb 0, index 27)"
+21:27:53,finger,1,70 − 61,3,sub,10,10,0.97,4.5,"ok: 十の位 五珠 払う - expected 人差し指, used 人差し指 (votes thumb 0, index 41)"
+21:27:54,done_step,1,70 − 61,3,sub,10,10,0.97,4.7,half right: 十の位 right
+21:27:54,step,1,70 − 61,4,sub,9,10,0.97,0.0,
+21:27:57,finger,1,70 − 61,4,sub,9,0,0.16,2.1,"ok: 十の位 一珠 払う 1 - expected 人差し指, used 人差し指 (votes thumb 0, index 25)"
+21:28:00,finger,1,70 − 61,4,sub,9,9,1.00,5.2,"ok: 一の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 39)"
+21:28:00,finger,1,70 − 61,4,sub,9,9,1.00,5.2,"ok: 一の位 一珠 入れる 4 - expected 親指, used 親指 (votes thumb 25, index 0)"
+21:28:00,done_step,1,70 − 61,4,sub,9,9,1.00,5.6,"half right: 十の位 right,一の位 right"
+21:28:00,correct,1,70 − 61,4,sub,9,9,1.00,5.6,"answer 9, wrong moves 0"
+21:28:02,step,2,38 + 22,1,clear,0,9,1.00,0.0,
+21:28:03,guard,2,38 + 22,1,clear,0,9,1.00,1.2,"hand 16.6 s, 37 reading(s) kept out of the other columns (e.g. 0000017)"
+21:28:04,done_step,2,38 + 22,1,clear,0,0,0.99,2.2,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+21:28:05,step,2,38 + 22,2,set,38,0,0.99,0.0,
+21:28:07,finger,2,38 + 22,2,set,38,30,0.94,2.0,"ok: 十の位 一珠 入れる 3 - expected 親指, used 親指 (votes thumb 9, index 0)"
+21:28:08,finger,2,38 + 22,2,set,38,38,0.87,2.8,"ok: 一の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 17)"
+21:28:08,finger,2,38 + 22,2,set,38,38,0.87,2.8,"ok: 一の位 一珠 入れる 3 - expected 親指, used 親指 (votes thumb 13, index 0)"
+21:28:08,done_step,2,38 + 22,2,set,38,38,0.87,3.0,"half right: 十の位 right,一の位 right"
+21:28:09,step,2,38 + 22,3,add,58,38,0.87,0.0,
+21:28:15,finger,2,38 + 22,3,add,58,58,1.00,5.5,"ok: 十の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 10)"
+21:28:15,finger,2,38 + 22,3,add,58,58,1.00,5.5,"ok: 十の位 一珠 払う 3 - expected 人差し指, used 人差し指 (votes thumb 5, index 11)"
+21:28:15,done_step,2,38 + 22,3,add,58,58,1.00,5.7,half right: 十の位 right
+21:28:16,step,2,38 + 22,4,add,60,58,1.00,0.0,
+21:28:19,finger,2,38 + 22,4,add,60,50,0.99,2.6,"ok: 一の位 一珠 払う 3 - expected 人差し指, used 人差し指 (votes thumb 0, index 26)"
+21:28:19,finger,2,38 + 22,4,add,60,50,0.99,2.6,"ok: 一の位 五珠 払う - expected 人差し指, used 人差し指 (votes thumb 0, index 30)"
+21:28:20,finger,2,38 + 22,4,add,60,60,0.23,4.4,"ok: 十の位 一珠 入れる 1 - expected 親指, used 親指 (votes thumb 9, index 0)"
+21:28:21,done_step,2,38 + 22,4,add,60,60,0.23,5.0,"half right: 十の位 right,一の位 right"
+21:28:21,correct,2,38 + 22,4,add,60,60,0.23,5.0,"answer 60, wrong moves 0"
+21:28:23,step,3,53 + 38,1,clear,0,60,0.23,0.0,
+21:28:24,done_step,3,53 + 38,1,clear,0,0,0.99,1.1,"half right: 百万の位 right,十万の位 right,万の位 right,千の位 right,百の位 right,十の位 right,一の位 right"
+21:28:25,step,3,53 + 38,2,set,53,0,0.99,0.0,
+21:28:27,finger,3,53 + 38,2,set,53,50,0.05,1.6,"ok: 十の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 12)"
+21:28:28,finger,3,53 + 38,2,set,53,53,0.99,3.0,"ok: 一の位 一珠 入れる 3 - expected 親指, used 親指 (votes thumb 7, index 0)"
+21:28:28,done_step,3,53 + 38,2,set,53,53,0.99,3.2,"half right: 十の位 right,一の位 right"
+21:28:29,step,3,53 + 38,3,add,83,53,0.99,0.0,
+21:28:31,finger,3,53 + 38,3,add,83,83,0.77,1.9,"ok: 十の位 一珠 入れる 3 - expected 親指, used 親指 (votes thumb 8, index 0)"
+21:28:31,done_step,3,53 + 38,3,add,83,83,0.77,2.1,half right: 十の位 right
+21:28:32,step,3,53 + 38,4,add,91,83,0.77,0.0,
+21:28:35,finger,3,53 + 38,4,add,91,81,0.86,3.0,"ok: 一の位 一珠 払う 2 - expected 人差し指, used 人差し指 (votes thumb 7, index 21)"
+21:28:37,finger,3,53 + 38,4,add,91,91,0.77,4.8,"ok: 十の位 一珠 入れる 1 - expected 親指, used 親指 (votes thumb 7, index 0)"
+21:28:38,done_step,3,53 + 38,4,add,91,91,0.77,5.4,"half right: 十の位 right,一の位 right"
+21:28:38,correct,3,53 + 38,4,add,91,91,0.77,5.4,"answer 91, wrong moves 0"
+21:28:39,guard,3,53 + 38,4,add,91,91,0.77,6.3,"hand 32.2 s, 19 reading(s) kept out of the other columns (e.g. 0000071)"
+21:28:40,step,4,68 − 28,1,clear,0,91,0.98,0.0,
+21:28:41,done_step,4,68 − 28,1,clear,0,0,0.96,0.7,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+21:28:42,step,4,68 − 28,2,set,68,0,0.99,0.0,
+21:28:42,guard,4,68 − 28,2,set,68,0,0.99,0.6,marker 0.1 s
+21:28:46,finger,4,68 − 28,2,set,68,60,0.85,4.4,"ok: 十の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 13)"
+21:28:46,finger,4,68 − 28,2,set,68,60,0.85,4.4,"ok: 十の位 一珠 入れる 1 - expected 親指, used 親指 (votes thumb 12, index 0)"
+21:28:47,finger,4,68 − 28,2,set,68,68,0.94,5.0,"ok: 一の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 12)"
+21:28:47,finger,4,68 − 28,2,set,68,68,0.94,5.0,"ok: 一の位 一珠 入れる 3 - expected 親指, used 親指 (votes thumb 11, index 0)"
+21:28:47,done_step,4,68 − 28,2,set,68,68,0.94,5.4,"half right: 十の位 right,一の位 right"
+21:28:48,step,4,68 − 28,3,sub,48,68,0.94,0.0,
+21:28:51,finger,4,68 − 28,3,sub,48,48,0.99,3.1,"ok: 十の位 一珠 入れる 3 - expected 親指, used 親指 (votes thumb 9, index 0)"
+21:28:51,finger,4,68 − 28,3,sub,48,48,0.99,3.1,"ok: 十の位 五珠 払う - expected 人差し指, used 人差し指 (votes thumb 0, index 24)"
+21:28:51,done_step,4,68 − 28,3,sub,48,48,0.99,3.3,half right: 十の位 right
+21:28:52,step,4,68 − 28,4,sub,40,48,0.99,0.0,
+21:28:55,done_step,4,68 − 28,4,sub,40,40,1.00,3.2,half right: 一の位 right
+21:28:55,correct,4,68 − 28,4,sub,40,40,1.00,3.2,"answer 40, wrong moves 0"
+21:28:55,finger,4,68 − 28,4,sub,40,40,1.00,3.2,"ok: 一の位 一珠 払う 3 - expected 人差し指, used 人差し指 (votes thumb 0, index 29)"
+21:28:55,finger,4,68 − 28,4,sub,40,40,1.00,3.2,"ok: 一の位 五珠 払う - expected 人差し指, used 人差し指 (votes thumb 0, index 33)"
+21:28:58,step,5,12 + 48,1,clear,0,40,1.00,0.0,
+21:29:01,done_step,5,12 + 48,1,clear,0,0,0.95,3.1,"half right: 百万の位 right,十万の位 right,万の位 right,千の位 right,百の位 right,十の位 right,一の位 right"
+21:29:02,step,5,12 + 48,2,set,12,0,0.95,0.0,
+21:29:04,finger,5,12 + 48,2,set,12,10,0.92,2.0,"ok: 十の位 一珠 入れる 1 - expected 親指, used 親指 (votes thumb 6, index 0)"
+21:29:04,finger,5,12 + 48,2,set,12,12,0.99,2.2,"ok: 一の位 一珠 入れる 2 - expected 親指, used 親指 (votes thumb 4, index 0)"
+21:29:04,done_step,5,12 + 48,2,set,12,12,0.99,2.6,"half right: 十の位 away,一の位 away"
+21:29:05,guard,5,12 + 48,2,set,12,12,0.99,3.5,"hand 20.4 s, 16 reading(s) kept out of the other columns (e.g. 0000046)"
+21:29:05,step,5,12 + 48,3,add,52,12,0.99,0.0,
+21:29:11,guard,5,12 + 48,3,add,52,12,0.99,5.6,hand 5.2 s
+21:29:12,guard,5,12 + 48,3,add,52,12,0.99,6.6,hand 0.2 s
+21:29:21,finger,5,12 + 48,3,add,52,62,1.00,15.6,"ok: 十の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 24)"
+21:29:21,guard,5,12 + 48,3,add,52,62,1.00,15.8,"hand 2.7 s, 8 reading(s) kept out of the other columns (e.g. 0000066)"
+21:29:23,finger,5,12 + 48,3,add,52,52,1.00,17.9,"ok: 十の位 一珠 払う 1 - expected 人差し指, used 人差し指 (votes thumb 0, index 20)"
+21:29:23,done_step,5,12 + 48,3,add,52,52,1.00,18.3,half right: 十の位 right
+21:29:24,step,5,12 + 48,4,add,60,52,1.00,0.0,
+21:29:26,finger,5,12 + 48,4,add,60,50,1.00,2.0,"ok: 一の位 一珠 払う 2 - expected 人差し指, used 人差し指 (votes thumb 0, index 13)"
+21:29:28,finger,5,12 + 48,4,add,60,60,0.78,3.7,"ok: 十の位 一珠 入れる 1 - expected 親指, used 親指 (votes thumb 7, index 0)"
+21:29:29,done_step,5,12 + 48,4,add,60,60,0.78,4.3,"half right: 十の位 right,一の位 right"
+21:29:29,correct,5,12 + 48,4,add,60,60,0.78,4.3,"answer 60, wrong moves 0"
+21:29:31,guard,5,12 + 48,4,add,60,60,0.78,6.4,hand 8.8 s
+21:29:31,step,6,79 − 43,1,clear,0,60,1.00,0.0,
+21:29:32,done_step,6,79 − 43,1,clear,0,0,0.98,0.9,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+21:29:33,step,6,79 − 43,2,set,79,0,1.00,0.0,
+21:29:34,finger,6,79 − 43,2,set,79,70,0.78,1.1,"ok: 十の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 12)"
+21:29:34,finger,6,79 − 43,2,set,79,70,0.78,1.1,"ok: 十の位 一珠 入れる 2 - expected 親指, used 親指 (votes thumb 11, index 0)"
+21:29:34,finger,6,79 − 43,2,set,79,79,1.00,1.6,"ok: 一の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 8)"
+21:29:34,finger,6,79 − 43,2,set,79,79,1.00,1.6,"ok: 一の位 一珠 入れる 4 - expected 親指, used 親指 (votes thumb 5, index 0)"
+21:29:35,done_step,6,79 − 43,2,set,79,79,1.00,2.0,"half right: 十の位 right,一の位 right"
+21:29:36,step,6,79 − 43,3,sub,39,79,1.00,0.0,
+21:29:41,finger,6,79 − 43,3,sub,39,39,0.88,5.4,"ok: 十の位 一珠 入れる 1 - expected 親指, used 親指 (votes thumb 9, index 0)"
+21:29:41,finger,6,79 − 43,3,sub,39,39,0.88,5.4,"ok: 十の位 五珠 払う - expected 人差し指, used 人差し指 (votes thumb 0, index 24)"
+21:29:41,done_step,6,79 − 43,3,sub,39,39,0.88,5.8,half right: 十の位 right
+21:29:42,step,6,79 − 43,4,sub,36,39,0.88,0.0,
+21:29:44,finger,6,79 − 43,4,sub,36,36,0.98,2.0,"ok: 一の位 一珠 払う 3 - expected 人差し指, used 人差し指 (votes thumb 0, index 11)"
+21:29:45,done_step,6,79 − 43,4,sub,36,36,0.98,2.2,half right: 一の位 away
+21:29:45,correct,6,79 − 43,4,sub,36,36,0.98,2.2,"answer 36, wrong moves 0"
+21:29:45,guard,6,79 − 43,4,sub,36,36,0.98,2.4,"hand 12.0 s, 13 reading(s) kept out of the other columns (e.g. 0000076)"
+21:29:47,step,7,38 − 14,1,clear,0,36,0.97,0.0,
+21:29:47,guard,7,38 − 14,1,clear,0,36,0.97,0.1,marker 0.3 s
+21:29:51,guard,7,38 − 14,1,clear,0,36,0.63,4.0,marker 0.1 s
+21:29:52,stopped,7,38 − 14,1,clear,0,36,0.70,5.4,reset by the user

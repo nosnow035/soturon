@@ -1,0 +1,31 @@
+﻿time,event,detail,ms,frame
+21:25:40.375,coach,start C:\Users\Notak\Downloads\珠算システムv11 python　独自判定　手順なし　縦式　列CNN　列の右半分　手指改良\coach\20261210_212540,,515
+21:25:43.030,hands,on the board,,552
+21:25:43.855,hands,away,,564
+21:25:44.637,hands,on the board,,575
+21:25:50.561,hands,away,,655
+21:25:53.066,hands,on the board,,690
+21:26:00.789,hands,away,,800
+21:26:06.716,hands,on the board,,889
+21:26:07.723,hands,away,,904
+21:26:09.809,hands,on the board,,936
+21:26:12.228,hands,away,,970
+21:26:15.544,hands,on the board,,1019
+21:26:24.219,hands,away,,1145
+21:26:26.809,hands,on the board,,1184
+21:26:33.790,hands,away,,1288
+21:26:34.506,hands,on the board,,1299
+21:26:35.168,hands,away,,1309
+21:26:35.305,hands,on the board,,1311
+21:26:52.538,hands,away,,1567
+21:26:55.624,hands,on the board,,1612
+21:27:00.220,hands,away,,1677
+21:27:00.716,hands,on the board,,1683
+21:27:01.155,hands,away,,1689
+21:27:05.851,hands,on the board,,1754
+21:27:13.768,hands,away,,1861
+21:27:13.982,hands,on the board,,1864
+21:27:19.363,hands,away,,1936
+21:27:21.017,hands,on the board,,1959
+21:27:27.170,hands,away,,2040
+21:27:29.502,coach,done,,2070
