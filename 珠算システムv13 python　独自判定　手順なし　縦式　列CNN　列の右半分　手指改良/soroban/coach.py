@@ -49,8 +49,8 @@ from .coach_plan import (DONE_S, GUARD_SETTLE, HEADER, MARGIN_COLUMNS, MUL_ORDER
                          random_problems, renumber, wrong_text, PART_NAME)
 
 STAMP_PATH = path('assets', 'stamp_seikai.png')
-VERSION_TEXT = 'AR 指導モード（珠算システム v11 Python版・独自判定・手順なし・列CNN・手指改良・列の右半分）'          # 「手順なし」 folder
-VERSION_TEXT_SILENT = 'AR 指導モード（珠算システム v11 Python版・独自判定・間違い指摘なし・手順なし・列CNN・手指改良・列の右半分）'
+VERSION_TEXT = 'AR 指導モード（珠算システム v13 Python版・独自判定・手順なし・列CNN・手指改良・列の右半分）'          # 「手順なし」 folder
+VERSION_TEXT_SILENT = 'AR 指導モード（珠算システム v13 Python版・独自判定・間違い指摘なし・手順なし・列CNN・手指改良・列の右半分）'
 
 WHITE_RGB = (0.95, 0.96, 0.97)
 START_RGB = (0.45, 0.74, 1.0)                    # 四則演算: where to start (blue)
@@ -1000,7 +1000,7 @@ class Coach:
         D = self.det
         D.event_file = os.path.join(S['dir'], 'events.csv')
         with open(os.path.join(S['dir'], 'session.json'), 'w', encoding='utf-8') as f:
-            json.dump({'started': time.strftime('%Y-%m-%d %H:%M:%S'), 'version': 'v11-python-own-colcnn-hands-halfright', 'hands_api': self.cfg['hands'].get('Api', 'tasks'), 'problems': S['problems'],
+            json.dump({'started': time.strftime('%Y-%m-%d %H:%M:%S'), 'version': 'v13-python-own-colcnn-hands-halfright', 'hands_api': self.cfg['hands'].get('Api', 'tasks'), 'problems': S['problems'],
                        'seed': seed, 'random_problems': rnd, 'operation': self._op(), 'digits': n,
                        'lesson': self._lesson() if self._intro() else None,
                        'operand_digits': od, 'mul_digits': list(mul), 'mul_order': self._mulorder(),

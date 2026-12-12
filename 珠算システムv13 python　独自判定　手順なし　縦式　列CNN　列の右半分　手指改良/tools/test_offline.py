@@ -633,7 +633,7 @@ for _ in range(3):
         js = json.load(f)
     sets.append((S4['seed'], [(q['op'], q['a'], q['b']) for q in S4['problems']]))
     check(js['random_problems'] is True and js['seed'] == S4['seed'] and js['problems'] == S4['problems']
-          and js['version'] == 'v11-python-own-colcnn-hands-halfright',
+          and js['version'] == 'v13-python-own-colcnn-hands-halfright',
           '毎回ちがう問題: seed %d in session.json, %s' % (S4['seed'], ', '.join(coach_mod.ptext(q) for q in S4['problems'])))
     check(all(coach_plan.sound_problem(q, n4) for q in S4['problems']) and
           sorted({q['op'] for q in S4['problems']}) == ['add', 'div', 'mul', 'sub'],
@@ -1111,7 +1111,7 @@ for no in range(lessons_mod.MAX_LESSON + 1):
         check(tt.get('a') == str(p['a']) and tt.get('b') == '' and 'を置く' not in co4.view.get('head', ''),
               '%s: 置く - the number in the 縦式 place, not on the top line ("%s")' % (name, co4.view.get('head')))
     js = json.load(open(os.path.join(co4.S['dir'], 'session.json'), encoding='utf-8'))
-    check(js['lesson'] == no and js['operation'] == 'intro' and js['version'] == 'v11-python-own-colcnn-hands-halfright',
+    check(js['lesson'] == no and js['operation'] == 'intro' and js['version'] == 'v13-python-own-colcnn-hands-halfright',
           '%s: session.json lesson %d' % (name, no))
     coach_mod.STAMP_S = 0.2                                 # then short, to reach the end screen
     time.sleep(0.4)
