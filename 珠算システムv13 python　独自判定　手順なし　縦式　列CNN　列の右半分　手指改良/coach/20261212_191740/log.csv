@@ -1,0 +1,25 @@
+﻿time,event,q,problem,step,kind,target,read,conf,step_s,note
+19:17:40,start,1,96 − 32,1,clear,0,,,0.0,5 problems
+19:17:40,step,1,96 − 32,1,clear,0,,,0.0,
+19:17:43,done_step,1,96 − 32,1,clear,0,0,0.74,2.5,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+19:17:44,step,1,96 − 32,2,set,96,0,0.99,0.0,
+19:17:45,guard,1,96 − 32,2,set,96,0,0.99,0.9,marker 0.1 s
+19:17:47,done_step,1,96 − 32,2,set,96,96,0.98,3.3,"half right: 十の位 away,一の位 away"
+19:17:47,finger,1,96 − 32,2,set,96,96,0.98,3.3,"ok: 十の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 8)"
+19:17:47,finger,1,96 − 32,2,set,96,96,0.98,3.3,"ok: 十の位 一珠 入れる 4 - expected 親指, used 親指 (votes thumb 6, index 0)"
+19:17:47,finger,1,96 − 32,2,set,96,96,0.98,3.3,"ok: 一の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 10)"
+19:17:47,finger,1,96 − 32,2,set,96,96,0.98,3.3,"ok: 一の位 一珠 入れる 1 - expected 親指, used 親指 (votes thumb 10, index 0)"
+19:17:47,guard,1,96 − 32,2,set,96,96,0.98,3.6,hand+marker 1.5 s
+19:17:48,step,1,96 − 32,3,sub,66,96,0.94,0.0,
+19:17:51,done_step,1,96 − 32,3,sub,66,66,1.00,2.6,half right: 十の位 away
+19:17:51,finger,1,96 − 32,3,sub,66,66,1.00,2.6,"ok: 十の位 一珠 払う 3 - expected 人差し指, used 人差し指 (votes thumb 0, index 10)"
+19:17:51,guard,1,96 − 32,3,sub,66,66,1.00,2.8,"marker+hand 1.2 s, 4 reading(s) kept out of the other columns (e.g. 0000067)"
+19:17:52,step,1,96 − 32,4,sub,64,66,0.99,0.0,
+19:17:55,done_step,1,96 − 32,4,sub,64,64,1.00,3.1,half right: 一の位 away
+19:17:55,correct,1,96 − 32,4,sub,64,64,1.00,3.1,"answer 64, wrong moves 0"
+19:17:55,finger,1,96 − 32,4,sub,64,64,1.00,3.1,"ok: 一の位 一珠 入れる 3 - expected 親指, used 親指 (votes thumb 4, index 0)"
+19:17:55,finger,1,96 − 32,4,sub,64,64,1.00,3.1,"ok: 一の位 五珠 払う - expected 人差し指, used 人差し指 (votes thumb 0, index 6)"
+19:17:55,guard,1,96 − 32,4,sub,64,64,1.00,3.3,hand 1.2 s
+19:17:57,step,2,84 + 91,1,clear,0,64,1.00,0.0,
+19:18:05,guard,2,84 + 91,1,clear,0,64,0.99,8.6,marker 0.1 s
+19:18:10,stopped,2,84 + 91,1,clear,0,64,0.98,12.6,reset by the user

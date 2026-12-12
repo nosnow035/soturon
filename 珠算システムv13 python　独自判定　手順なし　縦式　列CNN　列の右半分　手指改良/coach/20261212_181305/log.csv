@@ -1,0 +1,24 @@
+﻿time,event,q,problem,step,kind,target,read,conf,step_s,note
+18:13:05,start,1,9 + 5,1,clear,0,,,0.0,5 problems
+18:13:05,step,1,9 + 5,1,clear,0,,,0.0,
+18:13:05,done_step,1,9 + 5,1,clear,0,0,0.98,0.3,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+18:13:06,step,1,9 + 5,2,set,9,0,0.97,0.0,
+18:13:09,finger,1,9 + 5,2,set,9,9,0.99,2.5,"ok: 一の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 10)"
+18:13:09,finger,1,9 + 5,2,set,9,9,0.99,2.5,"ok: 一の位 一珠 入れる 4 - expected 親指, used 親指 (votes thumb 12, index 0)"
+18:13:09,done_step,1,9 + 5,2,set,9,9,0.99,2.7,half right: 一の位 right
+18:13:10,step,1,9 + 5,3,add,14,9,0.99,0.0,
+18:13:11,finger,1,9 + 5,3,add,14,0,0.96,1.2,"ok: 一の位 五珠 払う - expected 人差し指, used 人差し指 (votes thumb 0, index 14)"
+18:13:20,finger,1,9 + 5,3,add,14,14,0.99,10.3,"ok: 十の位 一珠 入れる 1 - expected 親指, used 親指 (votes thumb 17, index 0)"
+18:13:21,done_step,1,9 + 5,3,add,14,14,0.99,10.7,"half right: 十の位 right,一の位 right"
+18:13:21,correct,1,9 + 5,3,add,14,14,0.99,10.7,"answer 14, wrong moves 0"
+18:13:23,step,2,18 − 9,1,clear,0,14,0.99,0.0,
+18:13:25,guard,2,18 − 9,1,clear,0,14,0.99,2.4,marker+hand 17.4 s
+18:13:26,done_step,2,18 − 9,1,clear,0,0,1.00,3.2,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+18:13:27,step,2,18 − 9,2,set,18,0,1.00,0.0,
+18:13:29,finger,2,18 − 9,2,set,18,10,0.99,2.1,"ok: 十の位 一珠 入れる 1 - expected 親指, used 親指 (votes thumb 8, index 0)"
+18:13:35,finger,2,18 − 9,2,set,18,18,0.93,7.9,"ok: 一の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 73)"
+18:13:35,finger,2,18 − 9,2,set,18,18,0.93,7.9,"ok: 一の位 一珠 入れる 3 - expected 親指, used 親指 (votes thumb 66, index 0)"
+18:13:35,done_step,2,18 − 9,2,set,18,18,0.93,8.1,"half right: 十の位 right,一の位 right"
+18:13:36,step,2,18 − 9,3,sub,9,18,0.93,0.0,
+18:13:38,guard,2,18 − 9,3,sub,9,18,0.93,1.9,hand 9.7 s
+18:17:11,stopped,2,18 − 9,3,sub,9,18,0.97,214.8,reset by the user

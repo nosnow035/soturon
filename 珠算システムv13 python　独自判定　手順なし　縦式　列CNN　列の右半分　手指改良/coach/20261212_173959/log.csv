@@ -1,0 +1,20 @@
+﻿time,event,q,problem,step,kind,target,read,conf,step_s,note
+17:39:59,start,1,1 を置く,1,clear,0,,,0.0,9 problems
+17:39:59,step,1,1 を置く,1,clear,0,,,0.0,
+17:39:59,done_step,1,1 を置く,1,clear,0,0,0.99,0.5,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+17:40:00,step,1,1 を置く,2,set,1,0,0.97,0.0,
+17:40:03,guard,1,1 を置く,2,set,1,0,1.00,3.1,marker+hand 0.9 s
+17:40:04,guard,1,1 を置く,2,set,1,0,1.00,4.2,marker 0.1 s
+17:40:06,done_step,1,1 を置く,2,set,1,1,0.94,6.3,half right: 一の位 away
+17:40:06,correct,1,1 を置く,2,set,1,1,0.94,6.3,"answer 1, wrong moves 0"
+17:40:06,finger,1,1 を置く,2,set,1,1,0.94,6.3,"unknown: 一の位 一珠 入れる 1 - expected 親指, used - (votes thumb 0, index 0)"
+17:40:07,guard,1,1 を置く,2,set,1,1,0.98,7.0,marker 0.1 s
+17:40:09,step,2,2 を置く,1,clear,0,1,0.98,0.0,
+17:40:10,guard,2,2 を置く,1,clear,0,1,0.97,1.2,marker 0.1 s
+17:40:11,guard,2,2 を置く,1,clear,0,1,0.97,1.9,marker 0.1 s
+17:40:13,guard,2,2 を置く,1,clear,0,1,0.96,4.1,marker 1.8 s
+17:40:23,guard,2,2 を置く,1,clear,0,22,0.19,14.7,marker 9.8 s
+17:40:33,guard,2,2 を置く,1,clear,0,1,0.97,24.7,marker 9.3 s
+17:40:35,done_step,2,2 を置く,1,clear,0,0,0.96,26.3,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+17:40:36,step,2,2 を置く,2,set,2,0,1.00,0.0,
+17:40:41,stopped,2,2 を置く,2,set,2,0,0.99,5.5,reset by the user

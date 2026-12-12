@@ -1,0 +1,303 @@
+{
+ "started": "2026-12-12 16:52:36",
+ "version": "v11-python-own-colcnn-hands-halfright",
+ "hands_api": "tasks",
+ "problems": [
+  {
+   "a": 1,
+   "b": 0,
+   "op": "put",
+   "ans": 1
+  },
+  {
+   "a": 2,
+   "b": 0,
+   "op": "put",
+   "ans": 2
+  },
+  {
+   "a": 3,
+   "b": 0,
+   "op": "put",
+   "ans": 3
+  },
+  {
+   "a": 4,
+   "b": 0,
+   "op": "put",
+   "ans": 4
+  },
+  {
+   "a": 5,
+   "b": 0,
+   "op": "put",
+   "ans": 5
+  },
+  {
+   "a": 6,
+   "b": 0,
+   "op": "put",
+   "ans": 6
+  },
+  {
+   "a": 7,
+   "b": 0,
+   "op": "put",
+   "ans": 7
+  },
+  {
+   "a": 8,
+   "b": 0,
+   "op": "put",
+   "ans": 8
+  },
+  {
+   "a": 9,
+   "b": 0,
+   "op": "put",
+   "ans": 9
+  }
+ ],
+ "seed": 616245,
+ "random_problems": true,
+ "operation": "intro",
+ "digits": 7,
+ "lesson": 0,
+ "operand_digits": 1,
+ "mul_digits": [
+  1,
+  3
+ ],
+ "mul_order": "kakeru",
+ "div_digits": [
+  2,
+  1
+ ],
+ "remainder": false,
+ "margin_right": 0.183,
+ "judgement": "own: guard + fingertips right of the column middle (halfright) (no operation-completion detection of the prior study)",
+ "guard_settle_s": 0.25,
+ "guard": true,
+ "guard_live": true,
+ "wrong_repeat": 2,
+ "wrong_coach": false,
+ "tejun_panel": "off",
+ "complete_mode": "halfright",
+ "column_release_ms": 100.0,
+ "column_pad": 0.35,
+ "half_hold_ms": 500.0,
+ "half_line": 0.5,
+ "half_left": true,
+ "half_tips": [
+  4,
+  8
+ ],
+ "layout": "較正済み 2026-12-03 15:03",
+ "settings": {
+  "coach": {
+   "Columns": 7,
+   "Problems": 5,
+   "Seed": 1,
+   "Operation": "intro",
+   "Operanddigits": 1,
+   "Randomproblems": true,
+   "Muldigits_a": 1,
+   "Muldigits_b": 3,
+   "Divdigits_a": 2,
+   "Divdigits_b": 1,
+   "Remainder": false,
+   "Mulorder": "kakeru",
+   "Learnerview": false,
+   "Guard": true,
+   "Guardlive": true,
+   "Wrongcoach": false,
+   "Completemode": "halfright",
+   "Columnreleasems": 100,
+   "Halfholdms": 500,
+   "Halfline": 0.5,
+   "Halfleft": true,
+   "Halftips": [
+    4,
+    8
+   ],
+   "Columnpad": 0.35,
+   "Tejunmode": "off",
+   "Introcolumns": 4,
+   "Fingercheck": "show",
+   "Fingerreach": 0.6,
+   "Fingermargin": 0.1,
+   "Fingervotes": 2,
+   "Outdir": "",
+   "Lesson": 0
+  },
+  "detect": {
+   "Markerdict": "DICT_4X4_50",
+   "Markerids": "0,1,2,3",
+   "Twomarkers": true,
+   "Hold_s": 1.0,
+   "Marginleft": 0.0,
+   "Margintop": 0.0,
+   "Marginbottom": 0.0,
+   "Marginright": 0.183,
+   "Minpoints": 1,
+   "Readevery_s": 0.1667,
+   "Cnnmodel": "models/column_cnn.onnx",
+   "Calibmodel": "models/slot_cnn.onnx",
+   "Readergeometry": "models/board_geometry.json"
+  }
+ },
+ "finger_check": {
+  "mode": "show",
+  "reach": 0.6,
+  "margin": 0.1,
+  "min_votes": 2,
+  "approach_slots": 0.5,
+  "method": "2D: thumb tip (4) / index tip (8) on the board, the one nearer the push path of each move gets the frame's vote"
+ },
+ "plans": [
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 1,
+    "title": "1 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 2,
+    "title": "2 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 3,
+    "title": "3 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 4,
+    "title": "4 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 5,
+    "title": "5 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 6,
+    "title": "6 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 7,
+    "title": "7 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 8,
+    "title": "8 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 9,
+    "title": "9 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   }
+  ]
+ ]
+}

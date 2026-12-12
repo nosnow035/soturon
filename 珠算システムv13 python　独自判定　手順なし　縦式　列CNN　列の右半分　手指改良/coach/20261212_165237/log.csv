@@ -1,0 +1,6 @@
+﻿time,event,q,problem,step,kind,target,read,conf,step_s,note
+16:52:37,start,1,1 を置く,1,clear,0,,,0.0,9 problems
+16:52:37,step,1,1 を置く,1,clear,0,,,0.0,
+16:52:38,guard,1,1 を置く,1,clear,0,,,0.8,marker 0.5 s
+16:52:38,done_step,1,1 を置く,1,clear,0,0,1.00,0.8,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+16:52:39,step,1,1 を置く,2,set,1,0,1.00,0.0,

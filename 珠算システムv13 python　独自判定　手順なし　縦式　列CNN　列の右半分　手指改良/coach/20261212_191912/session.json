@@ -1,0 +1,505 @@
+{
+ "started": "2026-12-12 19:19:12",
+ "version": "v11-python-own-colcnn-hands-halfright",
+ "hands_api": "tasks",
+ "problems": [
+  {
+   "a": 346865,
+   "b": 525628,
+   "op": "add",
+   "ans": 872493
+  },
+  {
+   "a": 555384,
+   "b": 543478,
+   "op": "add",
+   "ans": 1098862
+  },
+  {
+   "a": 310924,
+   "b": 375085,
+   "op": "add",
+   "ans": 686009
+  },
+  {
+   "a": 282392,
+   "b": 179361,
+   "op": "add",
+   "ans": 461753
+  },
+  {
+   "a": 157734,
+   "b": 897322,
+   "op": "add",
+   "ans": 1055056
+  }
+ ],
+ "seed": 360239,
+ "random_problems": true,
+ "operation": "add",
+ "digits": 7,
+ "lesson": null,
+ "operand_digits": 6,
+ "mul_digits": [
+  1,
+  3
+ ],
+ "mul_order": "kakeru",
+ "div_digits": [
+  2,
+  1
+ ],
+ "remainder": false,
+ "margin_right": 0.183,
+ "judgement": "own: guard + fingertips right of the column middle (halfright) (no operation-completion detection of the prior study)",
+ "guard_settle_s": 0.25,
+ "guard": true,
+ "guard_live": true,
+ "wrong_repeat": 2,
+ "wrong_coach": false,
+ "tejun_panel": "visual",
+ "complete_mode": "halfright",
+ "column_release_ms": 100.0,
+ "column_pad": 0.35,
+ "half_hold_ms": 500.0,
+ "half_line": 0.5,
+ "half_left": true,
+ "half_tips": [
+  4,
+  8
+ ],
+ "layout": "較正済み 2026-12-03 15:03",
+ "settings": {
+  "coach": {
+   "Columns": 7,
+   "Problems": 5,
+   "Seed": 1,
+   "Operation": "add",
+   "Operanddigits": 6,
+   "Randomproblems": true,
+   "Muldigits_a": 1,
+   "Muldigits_b": 3,
+   "Divdigits_a": 2,
+   "Divdigits_b": 1,
+   "Remainder": false,
+   "Mulorder": "kakeru",
+   "Learnerview": false,
+   "Guard": true,
+   "Guardlive": true,
+   "Wrongcoach": false,
+   "Completemode": "halfright",
+   "Columnreleasems": 100,
+   "Halfholdms": 500,
+   "Halfline": 0.5,
+   "Halfleft": true,
+   "Halftips": [
+    4,
+    8
+   ],
+   "Columnpad": 0.35,
+   "Tejunmode": "visual",
+   "Introcolumns": 4,
+   "Fingercheck": "log",
+   "Fingerreach": 0.6,
+   "Fingermargin": 0.1,
+   "Fingervotes": 2,
+   "Outdir": "",
+   "Lesson": 2
+  },
+  "detect": {
+   "Markerdict": "DICT_4X4_50",
+   "Markerids": "0,1,2,3",
+   "Twomarkers": true,
+   "Hold_s": 1.0,
+   "Marginleft": 0.0,
+   "Margintop": 0.0,
+   "Marginbottom": 0.0,
+   "Marginright": 0.183,
+   "Minpoints": 1,
+   "Readevery_s": 0.1667,
+   "Cnnmodel": "models/column_cnn.onnx",
+   "Calibmodel": "models/slot_cnn.onnx",
+   "Readergeometry": "models/board_geometry.json"
+  }
+ },
+ "finger_check": {
+  "mode": "log",
+  "reach": 0.6,
+  "margin": 0.1,
+  "min_votes": 2,
+  "approach_slots": 0.5,
+  "method": "2D: thumb tip (4) / index tip (8) on the board, the one nearer the push path of each move gets the frame's vote"
+ },
+ "plans": [
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 346865,
+    "title": "346865 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   },
+   {
+    "kind": "add",
+    "col": 1,
+    "place": 5,
+    "digit": 5,
+    "target": 846865,
+    "title": "十万の位に 5 を足す",
+    "tech": "直接",
+    "how": "五珠を入れる"
+   },
+   {
+    "kind": "add",
+    "col": 2,
+    "place": 4,
+    "digit": 2,
+    "target": 866865,
+    "title": "万の位に 2 を足す",
+    "tech": "5の補数（2の補数は3）",
+    "how": "五珠を入れて，一珠を3つ払う"
+   },
+   {
+    "kind": "add",
+    "col": 3,
+    "place": 3,
+    "digit": 5,
+    "target": 871865,
+    "title": "千の位に 5 を足す",
+    "tech": "10の補数（5の補数は5）",
+    "how": "五珠を払う（5を払う）→ 左の位に1を入れる"
+   },
+   {
+    "kind": "add",
+    "col": 4,
+    "place": 2,
+    "digit": 6,
+    "target": 872465,
+    "title": "百の位に 6 を足す",
+    "tech": "10の補数（6の補数は4）",
+    "how": "一珠を1つ入れてから，五珠を払う（5の補数）（4を払う）→ 左の位に1を入れる"
+   },
+   {
+    "kind": "add",
+    "col": 5,
+    "place": 1,
+    "digit": 2,
+    "target": 872485,
+    "title": "十の位に 2 を足す",
+    "tech": "直接",
+    "how": "一珠を2つ入れる"
+   },
+   {
+    "kind": "add",
+    "col": 6,
+    "place": 0,
+    "digit": 8,
+    "target": 872493,
+    "title": "一の位に 8 を足す",
+    "tech": "10の補数（8の補数は2）",
+    "how": "一珠を3つ入れてから，五珠を払う（5の補数）（2を払う）→ 左の位に1を入れる"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 555384,
+    "title": "555384 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   },
+   {
+    "kind": "add",
+    "col": 1,
+    "place": 5,
+    "digit": 5,
+    "target": 1055384,
+    "title": "十万の位に 5 を足す",
+    "tech": "10の補数（5の補数は5）",
+    "how": "五珠を払う（5を払う）→ 左の位に1を入れる"
+   },
+   {
+    "kind": "add",
+    "col": 2,
+    "place": 4,
+    "digit": 4,
+    "target": 1095384,
+    "title": "万の位に 4 を足す",
+    "tech": "直接",
+    "how": "一珠を4つ入れる"
+   },
+   {
+    "kind": "add",
+    "col": 3,
+    "place": 3,
+    "digit": 3,
+    "target": 1098384,
+    "title": "千の位に 3 を足す",
+    "tech": "直接",
+    "how": "一珠を3つ入れる"
+   },
+   {
+    "kind": "add",
+    "col": 4,
+    "place": 2,
+    "digit": 4,
+    "target": 1098784,
+    "title": "百の位に 4 を足す",
+    "tech": "5の補数（4の補数は1）",
+    "how": "五珠を入れて，一珠を1つ払う"
+   },
+   {
+    "kind": "add",
+    "col": 5,
+    "place": 1,
+    "digit": 7,
+    "target": 1098854,
+    "title": "十の位に 7 を足す",
+    "tech": "10の補数（7の補数は3）",
+    "how": "一珠を3つ払う（3を払う）→ 左の位に1を入れる"
+   },
+   {
+    "kind": "add",
+    "col": 6,
+    "place": 0,
+    "digit": 8,
+    "target": 1098862,
+    "title": "一の位に 8 を足す",
+    "tech": "10の補数（8の補数は2）",
+    "how": "一珠を2つ払う（2を払う）→ 左の位に1を入れる"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 310924,
+    "title": "310924 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   },
+   {
+    "kind": "add",
+    "col": 1,
+    "place": 5,
+    "digit": 3,
+    "target": 610924,
+    "title": "十万の位に 3 を足す",
+    "tech": "5の補数（3の補数は2）",
+    "how": "五珠を入れて，一珠を2つ払う"
+   },
+   {
+    "kind": "add",
+    "col": 2,
+    "place": 4,
+    "digit": 7,
+    "target": 680924,
+    "title": "万の位に 7 を足す",
+    "tech": "直接",
+    "how": "五珠と一珠2つを入れる"
+   },
+   {
+    "kind": "add",
+    "col": 3,
+    "place": 3,
+    "digit": 5,
+    "target": 685924,
+    "title": "千の位に 5 を足す",
+    "tech": "直接",
+    "how": "五珠を入れる"
+   },
+   {
+    "kind": "add",
+    "col": 5,
+    "place": 1,
+    "digit": 8,
+    "target": 686004,
+    "title": "十の位に 8 を足す",
+    "tech": "10の補数（8の補数は2）",
+    "how": "一珠を2つ払う（2を払う）→ 左の位に1を入れる（左の位も9なので，さらに左へ繰り上がる）"
+   },
+   {
+    "kind": "add",
+    "col": 6,
+    "place": 0,
+    "digit": 5,
+    "target": 686009,
+    "title": "一の位に 5 を足す",
+    "tech": "直接",
+    "how": "五珠を入れる"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 282392,
+    "title": "282392 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   },
+   {
+    "kind": "add",
+    "col": 1,
+    "place": 5,
+    "digit": 1,
+    "target": 382392,
+    "title": "十万の位に 1 を足す",
+    "tech": "直接",
+    "how": "一珠を1つ入れる"
+   },
+   {
+    "kind": "add",
+    "col": 2,
+    "place": 4,
+    "digit": 7,
+    "target": 452392,
+    "title": "万の位に 7 を足す",
+    "tech": "10の補数（7の補数は3）",
+    "how": "一珠を3つ払う（3を払う）→ 左の位に1を入れる"
+   },
+   {
+    "kind": "add",
+    "col": 3,
+    "place": 3,
+    "digit": 9,
+    "target": 461392,
+    "title": "千の位に 9 を足す",
+    "tech": "10の補数（9の補数は1）",
+    "how": "一珠を1つ払う（1を払う）→ 左の位に1を入れる"
+   },
+   {
+    "kind": "add",
+    "col": 4,
+    "place": 2,
+    "digit": 3,
+    "target": 461692,
+    "title": "百の位に 3 を足す",
+    "tech": "5の補数（3の補数は2）",
+    "how": "五珠を入れて，一珠を2つ払う"
+   },
+   {
+    "kind": "add",
+    "col": 5,
+    "place": 1,
+    "digit": 6,
+    "target": 461752,
+    "title": "十の位に 6 を足す",
+    "tech": "10の補数（6の補数は4）",
+    "how": "一珠を4つ払う（4を払う）→ 左の位に1を入れる"
+   },
+   {
+    "kind": "add",
+    "col": 6,
+    "place": 0,
+    "digit": 1,
+    "target": 461753,
+    "title": "一の位に 1 を足す",
+    "tech": "直接",
+    "how": "一珠を1つ入れる"
+   }
+  ],
+  [
+   {
+    "kind": "clear",
+    "target": 0,
+    "title": "そろばんを払う（ご破算）",
+    "tech": "",
+    "how": "左手でそろばんを手前に傾けて珠を全部下ろし，平らに戻してから，人差し指を梁にそって左から右へすべらせて五珠を上げる"
+   },
+   {
+    "kind": "set",
+    "target": 157734,
+    "title": "157734 を置く",
+    "tech": "",
+    "how": "上の位から順に置く"
+   },
+   {
+    "kind": "add",
+    "col": 1,
+    "place": 5,
+    "digit": 8,
+    "target": 957734,
+    "title": "十万の位に 8 を足す",
+    "tech": "直接",
+    "how": "五珠と一珠3つを入れる"
+   },
+   {
+    "kind": "add",
+    "col": 2,
+    "place": 4,
+    "digit": 9,
+    "target": 1047734,
+    "title": "万の位に 9 を足す",
+    "tech": "10の補数（9の補数は1）",
+    "how": "一珠を4つ入れてから，五珠を払う（5の補数）（1を払う）→ 左の位に1を入れる（左の位も9なので，さらに左へ繰り上がる）"
+   },
+   {
+    "kind": "add",
+    "col": 3,
+    "place": 3,
+    "digit": 7,
+    "target": 1054734,
+    "title": "千の位に 7 を足す",
+    "tech": "10の補数（7の補数は3）",
+    "how": "一珠を2つ入れてから，五珠を払う（5の補数）（3を払う）→ 左の位に1を入れる（左の位は五珠を入れて一珠を4つ払う）"
+   },
+   {
+    "kind": "add",
+    "col": 4,
+    "place": 2,
+    "digit": 3,
+    "target": 1055034,
+    "title": "百の位に 3 を足す",
+    "tech": "10の補数（3の補数は7）",
+    "how": "一珠を2つ払ってから，五珠を払う（7を払う）→ 左の位に1を入れる（左の位は五珠を入れて一珠を4つ払う）"
+   },
+   {
+    "kind": "add",
+    "col": 5,
+    "place": 1,
+    "digit": 2,
+    "target": 1055054,
+    "title": "十の位に 2 を足す",
+    "tech": "5の補数（2の補数は3）",
+    "how": "五珠を入れて，一珠を3つ払う"
+   },
+   {
+    "kind": "add",
+    "col": 6,
+    "place": 0,
+    "digit": 2,
+    "target": 1055056,
+    "title": "一の位に 2 を足す",
+    "tech": "5の補数（2の補数は3）",
+    "how": "五珠を入れて，一珠を3つ払う"
+   }
+  ]
+ ]
+}

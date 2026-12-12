@@ -1,0 +1,14 @@
+﻿time,event,detail,ms,frame
+18:20:11.440,coach,start C:\Users\Notak\Downloads\珠算システムv11 python　独自判定　手順なし　縦式　列CNN　列の右半分　手指改良\coach\20261212_182011,,75
+18:20:21.722,hands,on the board,,243
+18:20:29.536,hands,away,,364
+18:20:34.920,hands,on the board,,455
+18:20:38.916,hands,away,,525
+18:20:42.192,hands,on the board,,576
+18:20:44.914,hands,away,,621
+18:20:50.720,hands,on the board,,721
+18:21:00.354,hands,away,,877
+18:21:05.303,hands,on the board,,964
+18:21:17.229,hands,away,,1170
+18:21:26.997,hands,on the board,,1344
+18:21:30.881,coach,stopped,,1411

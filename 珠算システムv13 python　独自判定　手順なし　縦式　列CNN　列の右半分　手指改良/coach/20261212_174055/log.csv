@@ -1,0 +1,15 @@
+﻿time,event,q,problem,step,kind,target,read,conf,step_s,note
+17:40:55,start,1,997455 + 588445,1,clear,0,,,0.0,5 problems
+17:40:55,step,1,997455 + 588445,1,clear,0,,,0.0,
+17:40:55,done_step,1,997455 + 588445,1,clear,0,0,1.00,0.4,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+17:40:56,step,1,997455 + 588445,2,set,997455,0,0.99,0.0,
+17:40:59,finger,1,997455 + 588445,2,set,997455,6000,0.20,2.4,"unknown: 千の位 五珠 入れる - expected 人差し指, used - (votes thumb 0, index 0)"
+17:40:59,finger,1,997455 + 588445,2,set,997455,906006,0.23,2.6,"ok: 十万の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 14)"
+17:40:59,finger,1,997455 + 588445,2,set,997455,906006,0.23,2.6,"ok: 十万の位 一珠 入れる 4 - expected 親指, used 親指 (votes thumb 12, index 0)"
+17:40:59,finger,1,997455 + 588445,2,set,997455,906006,0.23,2.6,"unknown: 一の位 五珠 入れる - expected 人差し指, used - (votes thumb 0, index 0)"
+17:40:59,finger,1,997455 + 588445,2,set,997455,996006,0.10,3.0,"ok: 万の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 8)"
+17:40:59,finger,1,997455 + 588445,2,set,997455,996006,0.10,3.0,"ok: 万の位 一珠 入れる 4 - expected 親指, used 親指 (votes thumb 9, index 0)"
+17:41:03,guard,1,997455 + 588445,2,set,997455,990000,0.99,6.3,marker+hand 5.1 s
+17:41:10,guard,1,997455 + 588445,2,set,997455,990116,0.18,13.6,marker+hand 6.5 s
+17:41:11,guard,1,997455 + 588445,2,set,997455,990000,0.99,14.5,marker 0.1 s
+17:41:13,stopped,1,997455 + 588445,2,set,997455,990000,0.98,16.3,reset by the user

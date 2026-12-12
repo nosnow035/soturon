@@ -1,0 +1,37 @@
+﻿time,event,q,problem,step,kind,target,read,conf,step_s,note
+18:51:51,start,1,7 + 9,1,clear,0,,,0.0,5 problems
+18:51:51,step,1,7 + 9,1,clear,0,,,0.0,
+18:51:54,done_step,1,7 + 9,1,clear,0,0,0.83,2.6,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+18:51:55,step,1,7 + 9,2,set,7,0,1.00,0.0,
+18:51:55,guard,1,7 + 9,2,set,7,0,1.00,0.5,marker+hand 0.1 s
+18:51:57,guard,1,7 + 9,2,set,7,0,0.69,2.3,"marker 1.2 s, 4 reading(s) kept out of the other columns (e.g. 5500000)"
+18:52:10,guard,1,7 + 9,2,set,7,0,0.99,14.9,"marker+hand 10.9 s, 5 reading(s) kept out of the other columns (e.g. 0007722)"
+18:52:10,done_step,1,7 + 9,2,set,7,7,0.99,14.9,half right: 一の位 away
+18:52:10,finger,1,7 + 9,2,set,7,7,0.99,14.9,"ok: 一の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 8)"
+18:52:10,finger,1,7 + 9,2,set,7,7,0.99,14.9,"ok: 一の位 一珠 入れる 2 - expected 親指, used 親指 (votes thumb 7, index 0)"
+18:52:11,step,1,7 + 9,3,add,16,7,0.99,0.0,
+18:52:11,guard,1,7 + 9,3,add,16,7,0.99,0.2,marker 0.1 s
+18:52:17,finger,1,7 + 9,3,add,16,6,0.99,6.7,"ok: 一の位 一珠 払う 1 - expected 人差し指, used 人差し指 (votes thumb 0, index 7)"
+18:52:19,done_step,1,7 + 9,3,add,16,16,0.99,8.4,"half right: 十の位 away,一の位 away"
+18:52:19,correct,1,7 + 9,3,add,16,16,0.99,8.4,"answer 16, wrong moves 0"
+18:52:19,finger,1,7 + 9,3,add,16,16,0.99,8.4,"ok: 十の位 一珠 入れる 1 - expected 親指, used 親指 (votes thumb 10, index 0)"
+18:52:19,guard,1,7 + 9,3,add,16,16,0.99,8.6,hand 2.7 s
+18:52:21,step,2,17 − 9,1,clear,0,16,0.99,0.0,
+18:52:23,done_step,2,17 − 9,1,clear,0,0,0.77,1.8,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+18:52:24,step,2,17 − 9,2,set,17,0,0.99,0.0,
+18:52:27,finger,2,17 − 9,2,set,17,10,0.99,2.8,"ok: 十の位 一珠 入れる 1 - expected 親指, used 親指 (votes thumb 9, index 0)"
+18:52:27,done_step,2,17 − 9,2,set,17,17,0.99,3.2,"half right: 十の位 away,一の位 away"
+18:52:27,finger,2,17 − 9,2,set,17,17,0.99,3.2,"ok: 一の位 五珠 入れる - expected 人差し指, used 人差し指 (votes thumb 0, index 9)"
+18:52:27,finger,2,17 − 9,2,set,17,17,0.99,3.2,"ok: 一の位 一珠 入れる 2 - expected 親指, used 親指 (votes thumb 11, index 0)"
+18:52:27,guard,2,17 − 9,2,set,17,17,0.99,3.3,hand 1.6 s
+18:52:28,step,2,17 − 9,3,sub,8,17,0.99,0.0,
+18:52:45,guard,2,17 − 9,3,sub,8,17,0.98,16.2,marker 0.1 s
+18:52:46,guard,2,17 − 9,3,sub,8,17,0.97,17.4,marker 0.1 s
+18:52:57,guard,2,17 − 9,3,sub,8,17,0.97,28.5,marker 0.1 s
+18:53:00,guard,2,17 − 9,3,sub,8,17,0.97,32.2,hand 0.1 s
+18:53:08,guard,2,17 − 9,3,sub,8,17,0.98,40.1,marker 0.1 s
+18:53:13,guard,2,17 − 9,3,sub,8,17,0.97,44.6,"marker 0.3 s, 1 reading(s) kept out of the other columns (e.g. 0001000)"
+18:53:22,guard,2,17 − 9,3,sub,8,17,0.93,54.0,"marker+hand 1.0 s, 2 reading(s) kept out of the other columns (e.g. 6000017)"
+18:53:24,guard,2,17 − 9,3,sub,8,17,0.96,55.5,marker 0.2 s
+18:53:27,guard,2,17 − 9,3,sub,8,17,0.96,58.5,marker 0.1 s
+18:58:40,stopped,2,17 − 9,3,sub,8,17,0.98,372.1,reset by the user
