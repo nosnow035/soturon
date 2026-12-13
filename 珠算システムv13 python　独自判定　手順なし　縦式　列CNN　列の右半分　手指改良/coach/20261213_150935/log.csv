@@ -1,0 +1,4 @@
+﻿time,event,q,problem,step,kind,target,read,conf,step_s,note
+15:09:35,start,1,946132 + 214971,1,clear,0,,,0.0,5 problems
+15:09:35,step,1,946132 + 214971,1,clear,0,,,0.0,
+15:09:37,stopped,1,946132 + 214971,1,clear,0,,,2.1,reset by the user
