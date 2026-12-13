@@ -1,0 +1,6 @@
+﻿time,event,q,problem,step,kind,target,read,conf,step_s,note
+14:32:08,start,1,4 + 4,1,clear,0,,,0.0,5 problems
+14:32:08,step,1,4 + 4,1,clear,0,,,0.0,
+14:32:09,done_step,1,4 + 4,1,clear,0,0,0.99,0.4,"half right: 百万の位 away,十万の位 away,万の位 away,千の位 away,百の位 away,十の位 away,一の位 away"
+14:32:10,step,1,4 + 4,2,set,4,0,0.99,0.0,
+14:32:10,stopped,1,4 + 4,2,set,4,0,0.99,0.4,reset by the user

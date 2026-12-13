@@ -1,0 +1,21 @@
+﻿time,event,detail,ms,frame
+14:32:15.959,coach,start C:\Users\Notak\OneDrive\Desktop\卒業研究\soturon\珠算システムv13 python　独自判定　手順なし　縦式　列CNN　列の右半分　手指改良\coach\20261213_143215,,400
+14:32:18.740,hands,on the board,,447
+14:32:20.153,hands,away,,471
+14:32:37.508,hands,on the board,,716
+14:32:41.456,hands,away,,773
+14:32:41.650,hands,on the board,,776
+14:32:41.791,hands,away,,778
+14:32:41.987,hands,on the board,,781
+14:32:44.102,hands,away,,812
+14:32:44.524,hands,on the board,,818
+14:32:50.792,hands,away,,909
+14:32:59.838,hands,on the board,,1054
+14:33:14.908,hands,away,,1250
+14:33:15.003,hands,on the board,,1251
+14:33:15.071,hands,away,,1252
+14:33:15.252,hands,on the board,,1254
+14:33:19.902,hands,away,,1313
+14:33:20.449,hands,on the board,,1320
+14:33:20.613,hands,away,,1322
+14:33:28.959,coach,stopped,,1454
